@@ -32,8 +32,8 @@
 
 ## Benchmark Results
 - **results.m**: toma como valores y a porcentagem que prefere um pequeno aumento no limite do Medicaid, e valores x as porcentagens (definidas implicitamente) de indivíduos cobertos pelo Medicaid para resolver o equilíbrio político-econômico nos casos de referência e de FMAP zero; os valores são interpolados. Também plota valores na Figura 7.
-**eqmsolver.m**: função para resolver o ponto onde exatamente 50% das pessoas preferem um pequeno desvio
+- **eqmsolver.m**: função para resolver o ponto onde exatamente 50% das pessoas preferem um pequeno desvio
 
 ## Alternative Tax Results
 - **results.m**: toma como valores y a porcentagem que prefere um pequeno aumento no limite do Medicaid, e valores x as porcentagens (definidas implicitamente) de indivíduos cobertos pelo Medicaid para resolver o equilíbrio político-econômico nos casos de referência e de FMAP zero; os valores são interpolados. Também plota valores na Figura 7.
-**eqmsolver.m**: função para resolver o ponto onde exatamente 50% das pessoas preferem um pequeno desvio
+- **eqmsolver.m**: função para resolver o ponto onde exatamente 50% das pessoas preferem um pequeno desvio
